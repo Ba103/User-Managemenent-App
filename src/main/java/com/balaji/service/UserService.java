@@ -1,0 +1,16 @@
+package com.balaji.service;
+
+import com.balaji.entity.User;
+
+import java.util.List;
+
+public interface UserService {
+
+    public User createUser(User user);
+
+    public User getUserById(Long id);
+
+    public List<User> getAllUsers();
+
+    public String deleteUser(Long id);
+}
