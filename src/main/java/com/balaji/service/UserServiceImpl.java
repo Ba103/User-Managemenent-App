@@ -37,7 +37,7 @@ public class UserServiceImpl implements UserService{
     }
 
     @Override
-    public String deleteUser(Long id) {
+    public String deleteUserById(Long id) {
         userRepository.deleteById(id);
         return "User deleted successfully " +id;
     }

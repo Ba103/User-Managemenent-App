@@ -12,5 +12,5 @@ public interface UserService {
 
     public List<User> getAllUsers();
 
-    public String deleteUser(Long id);
+    public String deleteUserById(Long id);
 }

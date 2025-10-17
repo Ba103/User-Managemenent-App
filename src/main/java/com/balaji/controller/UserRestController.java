@@ -34,7 +34,7 @@ public class UserRestController {
     }
     @DeleteMapping("/delete/{id}")
     public ResponseEntity<String> deleteUserById(@PathVariable Long id){
-         userService.deleteUser(id);
+         userService.deleteUserById(id);
         return ResponseEntity.ok("user deleted success..!");
     }
 }
