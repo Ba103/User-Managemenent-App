@@ -1,8 +1,10 @@
 package com.balaji.service;
 
 import com.balaji.Jpa.UserRepository;
+import com.balaji.dto.UserDto;
 import com.balaji.entity.User;
 import com.balaji.exception.ResourseNotFoundException;
+import com.balaji.mapper.UserMapper;
 import org.springframework.stereotype.Service;
 import java.util.List;
 
@@ -11,16 +13,17 @@ import java.util.List;
 public class UserServiceImpl implements UserService{
 
     private final UserRepository userRepository;
+    private final UserMapper userMapper;
 
-
-    public UserServiceImpl(UserRepository userRepository) {
+    public UserServiceImpl(UserRepository userRepository,UserMapper userMapper) {
         this.userRepository = userRepository;
+        this.userMapper = userMapper;
     }
 
     @Override
     public User createUser(User user) {
-        User savedUser = userRepository.save(user);
-        return savedUser;
+     return   userRepository.save(user);
+
     }
 
     @Override
